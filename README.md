@@ -1,2 +1,2 @@
 # Linux-based-Honeypot
-Linux-based Intelligent Honerpot System
+Linux-based Intelligent Honeypot System
