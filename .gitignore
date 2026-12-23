@@ -1,9 +1,16 @@
-.venv/
-__pycache__/
-*.pyc
+# Cowrie environment and runtime data
+honeypot/cowrie-env/
+honeypot/var/
+honeypot/etc/
+
+# Sensitive captured data
+*.json
+*.log
 *.db
 *.sqlite3
-*.log
-.env
-secrets/
-captured_files/
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+honeypot/cowrie.cfg

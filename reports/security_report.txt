@@ -1,0 +1,17 @@
+
+===== HONEYPOT SECURITY REPORT =====
+
+Report Date: 2026-12-23 16:32:50.037177
+
+Source IP addresses: {'192.168.56.101'}
+Login attempts: 1
+Successful logins: 1
+Usernames detected: {'root'}
+
+Commands recorded:
+- whoami
+- hostname
+- help
+- exit
+
+===== REPORT COMPLETE =====
